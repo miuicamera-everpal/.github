@@ -1,8 +1,6 @@
-## MIUI Camera for the Xiaomi `everpal` family
+## Development for Redmi Note 11T / 11 5G / 11S 5G / POCO M4 Pro 5G (`everpal`)
 
-This organization contains only the repositories required to add MIUI Camera to an AOSP-based ROM for the Redmi Note 11T 5G / Redmi Note 11 5G / Redmi Note 11S 5G / POCO M4 Pro 5G (`evergo` / `evergreen` / `everpal` / `opal`).
-
-It is not a full device tree set. These repositories are intended to be used with your ROM's existing trees.
+This organization contains the device trees and vendor repositories required to add MIUI Camera to AOSP-based ROMs for the Xiaomi MT6833 `everpal` family (`evergo` / `evergreen` / `everpal` / `opal`). It does not host full ROM trees; only the repositories needed for MIUI Camera are included.
 
 <table>
 <tr>
@@ -10,24 +8,13 @@ It is not a full device tree set. These repositories are intended to be used wit
 
 ### MIUI Camera repositories
 
-* [**MIUI Camera device tree**](https://github.com/MiuiCamera-for-everpal/device_xiaomi_miuicamera-everpal) (`device_xiaomi_miuicamera-everpal`)<br>
-  Camera app patches, framework shims, sepolicy, and overlays.
-* [**MIUI Camera vendor tree**](https://github.com/MiuiCamera-for-everpal/vendor_xiaomi_miuicamera-everpal) (`vendor_xiaomi_miuicamera-everpal`)<br>
-  Prebuilt MIUI Camera APK and camera JNI libraries.
+* [**MIUI Camera device tree**](https://github.com/MiuiCamera-for-everpal/device_xiaomi_miuicamera-everpal) (`device_xiaomi_miuicamera-everpal`)
+* [**MIUI Camera vendor tree**](https://github.com/MiuiCamera-for-everpal/vendor_xiaomi_miuicamera-everpal) (`vendor_xiaomi_miuicamera-everpal`)
 
-### Base device repositories
+### Required device repositories
 
 * [**Device tree**](https://github.com/MiuiCamera-for-everpal/device_xiaomi_everpal) (`device_xiaomi_everpal`)
 * [**Vendor tree**](https://github.com/MiuiCamera-for-everpal/vendor_xiaomi_everpal) (`vendor_xiaomi_everpal`)
-
-### Branches
-
-| Repository | Branch |
-| :--- | :--- |
-| `device_xiaomi_miuicamera-everpal` | `leica` |
-| `vendor_xiaomi_miuicamera-everpal` | `leica` |
-| `device_xiaomi_everpal` | `lineage-23.2` |
-| `vendor_xiaomi_everpal` | `lineage-23.2` |
 
 </td>
 <td width="35%" valign="middle">
@@ -35,18 +22,3 @@ It is not a full device tree set. These repositories are intended to be used wit
 </td>
 </tr>
 </table>
-
-### Integration
-
-```bash
-git clone https://github.com/MiuiCamera-for-everpal/device_xiaomi_everpal -b lineage-23.2 device/xiaomi/everpal
-git clone https://github.com/MiuiCamera-for-everpal/vendor_xiaomi_everpal -b lineage-23.2 vendor/xiaomi/everpal
-git clone https://github.com/MiuiCamera-for-everpal/device_xiaomi_miuicamera-everpal -b leica device/xiaomi/miuicamera-everpal
-git clone https://github.com/MiuiCamera-for-everpal/vendor_xiaomi_miuicamera-everpal -b leica vendor/xiaomi/miuicamera-everpal
-```
-
-When these four trees are used together, `device/xiaomi/everpal/device.mk` inherits the matching vendor tree and MIUI Camera device tree. No extra product configuration is required.
-
----
-
-MIUI Camera and its blobs belong to Xiaomi. The device trees are based on the LineageOS project.
