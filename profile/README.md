@@ -1,6 +1,14 @@
-## Development for Redmi Note 11T / 11 5G / 11S 5G / POCO M4 Pro 5G (`everpal`)
+## Development for Redmi Note 11 5G / 11T 5G / 11S 5G / POCO M4 Pro 5G (`everpal`)
 
-This organization contains the device trees and vendor repositories required to add MIUI Camera to AOSP-based ROMs for the Xiaomi MT6833 `everpal` family (`evergo` / `evergreen` / `everpal` / `opal`). It does not host full ROM trees; only the repositories needed for MIUI Camera are included.
+This organization contains the device trees and vendor repositories required to add MIUI Camera to AOSP-based ROMs for the Xiaomi MT6833 platform. It does not host full ROM trees; only the repositories needed for MIUI Camera are included.
+
+Devices supported by everpal:
+
+* Redmi Note 11 5G (`evergo`)
+* Redmi Note 11T 5G (`evergo`)
+* POCO M4 Pro 5G (`evergo`)
+* POCO M4 Pro 5G (`evergreen`)
+* Redmi Note 11S 5G (`opal`)
 
 <table>
 <tr>
