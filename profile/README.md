@@ -4,13 +4,13 @@ This organization contains the device and vendor repositories required to add MI
 
 ### Required device repositories
 
-* [**Device tree**](https://github.com/MiuiCamera-for-everpal/device_xiaomi_everpal) (`device_xiaomi_everpal`)
-* [**Vendor tree**](https://github.com/MiuiCamera-for-everpal/vendor_xiaomi_everpal) (`vendor_xiaomi_everpal`)
+* [**Device tree**](https://github.com/miuicamera-everpal/device_xiaomi_everpal) (`device_xiaomi_everpal`)
+* [**Vendor tree**](https://github.com/miuicamera-everpal/vendor_xiaomi_everpal) (`vendor_xiaomi_everpal`)
 
 ### MIUI Camera repositories
 
-* [**MIUI Camera device tree**](https://github.com/MiuiCamera-for-everpal/device_xiaomi_miuicamera-everpal) (`device_xiaomi_miuicamera-everpal`)
-* [**MIUI Camera vendor tree**](https://github.com/MiuiCamera-for-everpal/vendor_xiaomi_miuicamera-everpal) (`vendor_xiaomi_miuicamera-everpal`)
+* [**MIUI Camera device tree**](https://github.com/miuicamera-everpal/device_xiaomi_miuicamera-everpal) (`device_xiaomi_miuicamera-everpal`)
+* [**MIUI Camera vendor tree**](https://github.com/miuicamera-everpal/vendor_xiaomi_miuicamera-everpal) (`vendor_xiaomi_miuicamera-everpal`)
 
 ### Supported devices
 
