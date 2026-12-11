@@ -18,3 +18,6 @@ This organization contains the device and vendor repositories required to add MI
 * Redmi Note 11T 5G (`evergo`)
 * POCO M4 Pro 5G (`evergo` / `evergreen`)
 * Redmi Note 11S 5G (`opal`)
+
+> [!NOTE]
+> Only tested on `evergo`; might not work with all variants.
